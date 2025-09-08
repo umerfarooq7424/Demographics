@@ -133,7 +133,7 @@ elif selected_combined_option in [
 selected_size = st.sidebar.selectbox("(iii) Housing Size (Number of Bedrooms):", ['Studio-1BR' if x == '0-1 BR' else x for x in sorted(br_size_options)])
 housing_value = []
 if (selected_unit_type=='Allunits'):
-    housing_value=['All Values', 'First Tercile', 'Second Tercile', 'Third Tercile ']
+    housing_value=['All Values', 'First Tercile', 'Second Tercile', 'Third Tercile']
 else:
     housing_value=['All Values', '    Below Median', '    Above Median']
 
