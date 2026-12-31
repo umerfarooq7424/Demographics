@@ -11,3 +11,4 @@ python-dotenv
 mysql-connector-python
 pydeck
 pymysql
+pyarrow==17.0.0
